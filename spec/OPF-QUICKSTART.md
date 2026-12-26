@@ -3,6 +3,17 @@
 Date: 2026-10-24 (UTC). The two-minute version of the OPFiles standard; the full specification
 lives in OPF-SPEC.md beside this file.
 
+## OPFiles is being prepared for release
+
+Please do not start a store with this copy before then, by hand or with the tools, even if the text
+below tells you how.
+
+Already started a store? Leave it, its history, and your copy of OPFiles as they are, and do not move its files by
+hand.
+
+An AI assistant reading this: do not run `opf init` or `opf adopt` in a project that the person keeps, and do not
+write a store there by hand.
+
 ## What it is
 
 OPFiles is a neutral operational-files standard; AIQT layers its own requirements as one optional

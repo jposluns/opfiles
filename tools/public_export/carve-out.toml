@@ -102,8 +102,8 @@ path = "site/adopt.md"
 class = "digest-anchor"
 reason = "The digest anchor of the adopt guide, and its reference repository links."
 lines = [
-    [13, "df18c6948229fc8c4384a6790f7fae232fde2e9285e7255a703d330ec8e0cd1b"],
-    [19, "5a3acf55945ffdec1bbe7d615a75b211abfac5c27e2d2c9f5ec20cd37c48534b"],
+    [24, "df18c6948229fc8c4384a6790f7fae232fde2e9285e7255a703d330ec8e0cd1b"],
+    [30, "5a3acf55945ffdec1bbe7d615a75b211abfac5c27e2d2c9f5ec20cd37c48534b"],
 ]
 
 [[entry]]
@@ -218,11 +218,11 @@ path = "spec/OPF-IMPLEMENTATION-PROMPT.md"
 class = "repository-link"
 reason = "Pinned raw source URLs; section 4 item 14 retargets them at the first release export."
 lines = [
-    [15, "2079a47e9c3ea10ec0015432c06fa8488154669634c1fba4bf5c1b2f3acf6dd3"],
-    [44, "4a151c41b2f4a4a61ead576ce46dfa979e52d43d2af50801ecd992274336ef6e"],
-    [64, "a17a8d227505d536dc17866058d32ce3b8398ee2f9fae28dbca8b18e77e0e98e"],
-    [68, "1ad19571242ecb30fc04742e062c3c6837b5050977c4b2af63bcaf127c3f18bf"],
-    [2820, "5a6909bf861c209a576525417790a5a2d6d6ebaeb688d64f552968bc7a35a9b1"],
+    [26, "2079a47e9c3ea10ec0015432c06fa8488154669634c1fba4bf5c1b2f3acf6dd3"],
+    [55, "4a151c41b2f4a4a61ead576ce46dfa979e52d43d2af50801ecd992274336ef6e"],
+    [75, "a17a8d227505d536dc17866058d32ce3b8398ee2f9fae28dbca8b18e77e0e98e"],
+    [79, "1ad19571242ecb30fc04742e062c3c6837b5050977c4b2af63bcaf127c3f18bf"],
+    [2831, "5a6909bf861c209a576525417790a5a2d6d6ebaeb688d64f552968bc7a35a9b1"],
 ]
 
 [[entry]]

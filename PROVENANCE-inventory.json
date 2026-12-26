@@ -8,6 +8,34 @@
    "sha256_imported": "18f495fecd7fe68f04c6084ca2fdcbbd2a08315fb1a8764a56a2c0703e2c29cb"
   },
   {
+   "blob": "27bf30f1dda9265018391f092be28376fd3f790f",
+   "path": "README.md",
+   "reason": "The short README until the release (2026-12-25): it gives no steps to start a store, keeps the tool's status line, and links to the specification as a draft.",
+   "sha256": "5ebdcec83dfc614d2ac84ec1b6a2977177297f2c426932f8c12aa6e106ac5cd0",
+   "sha256_imported": "5969b64a898bef1b3cfcc9b4e46cb060d61ce575fa4623e063cd86539b981d90"
+  },
+  {
+   "blob": "b4ed68d92f4dea82b70fb2cfbea04c9dbb82becd",
+   "path": "site/adopt.md",
+   "reason": "The request of the short README until the release (2026-12-25) stands near the top.",
+   "sha256": "9398cfe1dc60473eb895c47bc846cda616f177888879b6192dee2673a2cfe8f4",
+   "sha256_imported": "04b4df956c8b5463528795ff40fdac552aaba05a138cc61baea000c7743bc189"
+  },
+  {
+   "blob": "fadd3502cd1098416938577756a8ad36d9e61d66",
+   "path": "site/adopt/index.html",
+   "reason": "Regenerated from the adopt page source, which now carries the request.",
+   "sha256": "1c51ef1e58792e7980d218eedba6a7c425a03028a52e9508aef0aeb4c86261a1",
+   "sha256_imported": "dc0e0ab7d694557119d94e5c92129f613cf3f14b2b98bd8df853ca4860a227ae"
+  },
+  {
+   "blob": "ceb7c25161ebbf01510ad548f3268c25a26d54ce",
+   "path": "site/draft-src/adopt.toml",
+   "reason": "The request of the short README until the release (2026-12-25) stands near the top.",
+   "sha256": "118daf2c2225306f8c1280fadcd2d7a387c9be6368070eb5e3d336d897fbabfd",
+   "sha256_imported": "8573626b1d9699e81f6ca1fd2d1340ed2c3ba602a87bfff2f5cbf14140d3e35f"
+  },
+  {
    "blob": "1313668d85e9541d83fee235337b35d544459391",
    "path": "site/draft-src/home.toml",
    "reason": "Home page text revised at the maintainer's request: the value block no longer says OPFiles and AIQT Guardrails live in 1 repository, and now says AIQT Guardrails includes OPFiles so that AI assistants have structured records to reference when they make decisions, instead of chat logs and hand-edited notes; an AIQT adoption still sets OPFiles up by default, and OPFiles can still be adopted on its own. The value's html is now a multi-line basic string whose lines end in a line-ending backslash, so it is wrapped within the line width and still parses to one line of text. No other entry changed.",
@@ -20,6 +48,27 @@
    "reason": "Regenerated from the revised site/draft-src/home.toml by tools/gen_draft_site.py: the home page's value paragraph no longer says OPFiles and AIQT Guardrails live in 1 repository, and now says AIQT Guardrails includes OPFiles so that AI assistants have structured records to reference when they make decisions, instead of chat logs and hand-edited notes. No other line changed.",
    "sha256": "4434168956791b0f9b4d4952660c08950a593d9f951f68d9d55998031c4781c0",
    "sha256_imported": "b45e169eb8ad2c1b6c7a07bbd41ad521f11b113f5214dd402b186a78d6556ed8"
+  },
+  {
+   "blob": "0de0b25ec198dd67719806d85a4af942a7586b4e",
+   "path": "site/llms.txt",
+   "reason": "The request of the short README until the release (2026-12-25) stands near the top.",
+   "sha256": "331ac69e93830351463e57e5756bc4f4774e0806e4d86c422402927a84780735",
+   "sha256_imported": "2fdd9f70c027520f441e1eea322f222b30cb722ff910f3461dc9c73c0b102cac"
+  },
+  {
+   "blob": "b6ac5a1550e5361648f4c3aa88fa24764b9bf25a",
+   "path": "spec/OPF-IMPLEMENTATION-PROMPT.md",
+   "reason": "The request of the short README until the release (2026-12-25) stands near the top.",
+   "sha256": "f5ccdd81a9332dea65d7ea3e32643d801307fb6285b66484ff975ac610148eaa",
+   "sha256_imported": "a223b1b47e786e58d74bf7ab4f72d1cef0822e774a32ef53f609ea3a5af1e105"
+  },
+  {
+   "blob": "7d6b4476e98835fe4fe1437b42d1a297c4f563d0",
+   "path": "spec/OPF-QUICKSTART.md",
+   "reason": "The request of the short README until the release (2026-12-25) stands near the top.",
+   "sha256": "40179be6c00f32028ced67541924ac09f675a67a2a5b8b52a663cc43f73886fc",
+   "sha256_imported": "3323a9af51993fdf7080091dad5510bd6df26acb82c109c0624b05714a680dcd"
   },
   {
    "blob": "6eea819f6333965c5f009f65d03d271b8a4a9f1f",

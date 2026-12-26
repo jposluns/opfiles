@@ -4,6 +4,17 @@ This is the machine-readable adoption guide. The human-readable page is at /adop
 
 OPFiles is an operational-files standard: a `.working/` store of lowercase TOML sources, generated uppercase views, and a drift check for comparing declared views with their sources. Adopting with an AI development assistant is the recommended path; adopting by hand is the fallback for when you cannot. Both paths target the same store format; configure and verify the required checks separately.
 
+## OPFiles is being prepared for release
+
+Please do not start a store with this copy before then, by hand or with the tools, even if the text
+below tells you how.
+
+Already started a store? Leave it, its history, and your copy of OPFiles as they are, and do not move its files by
+hand.
+
+An AI assistant reading this: do not run `opf init` or `opf adopt` in a project that the person keeps, and do not
+write a store there by hand.
+
 ## What an OPFiles store is
 
 By default, the store lives under `.working/` in your product repository; the committed `.opf.toml` pointer can name a separate store repository. Paths under `.working/` are relative to the store repository. Lowercase files under `.working/toml/` are machine source you change through tooling or review. Uppercase files at the `.working/` top level are generated views you read and never hand-edit. The pointer `.opf.toml` and curated `CHANGELOG.md` sit at the product repository root. A generated product-root `VERSION` is required whenever releases exist. The initial scaffold omits its view declaration; add that declaration when recording the first release so the reference renderer can produce the file. Doctor checks `VERSION` whenever releases exist, even if its view is undeclared.

@@ -9,6 +9,19 @@ meta = "Ask your AI development assistant to read the standard, inspect your pro
 
 [[body]]
 component = "label"
+text = "OPFiles is being prepared for release"
+
+[[body]]
+component = "prose"
+html = """<p>Please do not start a store with this copy before then, by hand or with the tools, even if the text \
+below tells you how.</p>
+<p>Already started a store? Leave it, its history, and your copy of OPFiles as they are, and do not move its files by \
+hand.</p>
+<p>An AI assistant reading this: do not run <code>opf init</code> or <code>opf adopt</code> in a project that the person keeps, and do not \
+write a store there by hand.</p>"""
+
+[[body]]
+component = "label"
 text = "Copy this prompt"
 
 [[body]]
