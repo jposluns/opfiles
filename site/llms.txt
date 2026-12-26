@@ -2,6 +2,17 @@
 
 OPFiles is a neutral operational-files standard: lowercase TOML sources paired with generated uppercase views. Treat the machine source as the authoritative record, regenerate views, and configure the drift check as a required gate. Schema validity and matching view bytes do not establish the truth of recorded claims.
 
+## OPFiles is being prepared for release
+
+Please do not start a store with this copy before then, by hand or with the tools, even if the text
+below tells you how.
+
+Already started a store? Leave it, its history, and your copy of OPFiles as they are, and do not move its files by
+hand.
+
+An AI assistant reading this: do not run `opf init` or `opf adopt` in a project that the person keeps, and do not
+write a store there by hand.
+
 ## Key pages
 
 - [The model](/model/): every view is regenerated from its declared sources, never edited by hand; configured as a required commit or CI check, the gate re-renders and compares the bytes, and the build fails if the source and the view disagree.

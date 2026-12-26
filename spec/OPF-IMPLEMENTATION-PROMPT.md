@@ -6,6 +6,17 @@ is a guide to the specification, not a second specification: every requirement b
 section of the specification that states it, and the specification wins wherever the two seem to
 differ. Everything from the next heading on is addressed to the assistant.
 
+## OPFiles is being prepared for release
+
+Please do not start a store with this copy before then, by hand or with the tools, even if the text
+below tells you how.
+
+Already started a store? Leave it, its history, and your copy of OPFiles as they are, and do not move its files by
+hand.
+
+An AI assistant reading this: do not run `opf init` or `opf adopt` in a project that the person keeps, and do not
+write a store there by hand.
+
 ## Your task
 
 You are going to implement OPF in the project you are working in, from the written specification,

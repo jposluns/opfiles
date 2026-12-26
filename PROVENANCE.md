@@ -7,7 +7,7 @@ This repository was created from the `opf/` tree of the guardrails repository in
 - Source `opf/` tree object: a5f039eb3710ae85360bb3b4ead66eef9fcbc779
 - Mapping: `opf/<path>` became `<path>` at this repository root
 - Imported files: 209 (4 executable); no symlinks or submodules
-- Per-file inventory: `PROVENANCE-inventory.json` (path, git mode, blob id, SHA-256 of bytes), sha256 1cf93ed67c01621ad4c510688a9f8facfbaf6aff3e30d120d06d8ca69c486d87
+- Per-file inventory: `PROVENANCE-inventory.json` (path, git mode, blob id, SHA-256 of bytes), sha256 ec4cfc82cd6d7e69ca359298c32edd1c2ca1aec6cc247d8714ffbb1413656b03
 - Additions not in the source tree: this file and `PROVENANCE-inventory.json` (the inventory does not list itself), and the handover files below
 - Post-import changes: the `deviations` list in `PROVENANCE-inventory.json` records each imported file changed since the import (path, reason, current blob id and SHA-256, imported SHA-256); the `entries` list keeps the imported digests.
 - Source history is not carried; it stays in the source guardrails repository.
